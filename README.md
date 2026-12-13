@@ -1,11 +1,27 @@
 # Varnica Sharma
 
-I work on applied machine learning and data science projects in natural language processing, demand forecasting, and healthcare research.
+**Applied machine learning · Data science**
 
-## Selected projects
-
-- **Public perception and NLP.** Benchmarked sentiment analysis methods and explored themes in online discussions of government policies in South Karnataka. [Repository](https://github.com/varnica-sharma/public-perception-nlp)
-- **Intermittent demand forecasting.** Compared statistical and machine learning models for forecasting demand during e-commerce flash sales. [Repository](https://github.com/varnica-sharma/Intermittent-Demand-Forecasting)
-- **Multimodal Alzheimer’s research.** Built a graph neural network to study cognitive status using clinical and imaging data, with a Streamlit research demo. [Repository](https://github.com/varnica-sharma/Multi-Modal-Alzheimer-Diagnosis)
+I build and evaluate models for text analysis, demand forecasting, and healthcare research.
 
 [LinkedIn](https://www.linkedin.com/in/varnica-sharma/)
+
+## Selected work
+
+### Public perception of government policy
+
+Benchmarked sentiment models on online discussions from South Karnataka and used topic clustering to identify recurring themes. This work was published at IEEE CIEES 2025.
+
+[Project repository](https://github.com/varnica-sharma/public-perception-nlp) · [IEEE paper](https://doi.org/10.1109/CIEES66347.2025.11300080)
+
+### Intermittent demand forecasting
+
+Compared statistical and machine learning methods on e-commerce flash sales. A simple seasonal forecast provided a strong baseline, while CatBoost performed best at detecting demand spikes.
+
+[Project repository](https://github.com/varnica-sharma/Intermittent-Demand-Forecasting)
+
+### Multimodal Alzheimer’s research
+
+Built a graph neural network to study cognitive status using clinical assessments, biomarkers, and MRI measurements. The project includes an interactive Streamlit research demo.
+
+[Project repository](https://github.com/varnica-sharma/Multi-Modal-Alzheimer-Diagnosis)
