@@ -1,6 +1,8 @@
 # Varnica Sharma
 
-**Applied machine learning · Data science**
+**Product engineering · Applied machine learning**
+
+I’m a Product Engineer at Johnson & Johnson. I previously worked there as a JJT Intern, where I built a proof of concept for AI-assisted document processing.
 
 I build and evaluate models for text analysis, demand forecasting, and healthcare research.
 
